@@ -1,2 +1,4 @@
 Name: Wajahat Junaid Siddiqui
 Roll No : 2026F-BCS-096
+Department : Computer Science
+Semester : 1st
