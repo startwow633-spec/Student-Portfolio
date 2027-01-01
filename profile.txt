@@ -1,4 +1,3 @@
-Name: Wajahat Junaid Siddiqui
-Roll No : 2026F-BCS-096
+This is my first Git Hub project 
 Department : Computer Science
 Semester : 1st
